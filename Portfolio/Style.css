@@ -1,0 +1,229 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body{
+    background:#0a192f;
+    color:white;
+}
+
+/* Navbar */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#020c1b;
+    padding:15px 50px;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00eaff;
+}
+
+.logo{
+    color:#00eaff;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    padding:0 50px;
+    background:linear-gradient(135deg,#020c1b,#0a192f);
+}
+
+.hero-text h1{
+    font-size:50px;
+    animation: slideIn 2s;
+}
+
+.hero-text span{
+    color:#00eaff;
+}
+
+.hero-text h3{
+    margin-top:10px;
+}
+
+.hero-text p{
+    margin:15px 0;
+    width:400px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background:#00eaff;
+    color:black;
+    margin-right:10px;
+    cursor:pointer;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.btn-outline{
+    background:transparent;
+    border:2px solid #00eaff;
+    color:#00eaff;
+}
+
+/* Sections */
+.section{
+    padding:80px 50px;
+    text-align:center;
+    animation: fadeIn 2s;
+}
+
+.dark{
+    background:#020c1b;
+}
+
+.skills-container,.project-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.skill,.project{
+    background:#00eaff;
+    color:black;
+    padding:15px 25px;
+    margin:10px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.skill:hover,.project:hover{
+    transform:translateY(-10px);
+}
+
+/* Resume Button */
+.resume-btn{
+    padding:12px 30px;
+    background:#00eaff;
+    color:black;
+    text-decoration:none;
+    border-radius:25px;
+}
+
+/* Footer */
+footer{
+    background:#020c1b;
+    text-align:center;
+    padding:20px;
+}
+
+/* Animations */
+@keyframes slideIn{
+    from{
+        transform:translateX(-100px);
+        opacity:0;
+    }
+    to{
+        transform:translateX(0);
+        opacity:1;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#020c1b,#0a192f);
+    padding:0 50px;
+}
+
+.hero-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:50px;
+    animation: slideIn 2s;
+}
+
+.hero-text span{
+    color:#00eaff;
+}
+
+.hero-text p{
+    margin:15px 0;
+    width:400px;
+}
+
+/* Image */
+.hero-img{
+    width:50%;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-img img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    border:4px solid #00eaff;
+    object-fit:cover;
+}
+/* Resume Section Spacing */
+.section h2{
+    margin-bottom: 25px;
+}
+
+.resume-btn{
+    display:inline-block;
+    margin-top: 20px;
+}
+
+/* Space between Resume and Contact section */
+#contact{
+    margin-top: 60px;
+}
